@@ -5,11 +5,11 @@ BATAS_MINIMAL = 75  # persen
 # Data contoh: nama -> daftar presensi per pertemuan
 # H = Hadir, I = Izin, S = Sakit, A = Alpa
 data_presensi = {
-    "2401001": {"nama": "Andi Pratama",   "presensi": list("HHHHHHHHHHHHHHHH")},
-    "2401002": {"nama": "Budi Santoso",   "presensi": list("HHAHHHAHHHAAHHHA")},
-    "2401003": {"nama": "Citra Lestari",  "presensi": list("HHHHIHHHHHHHSHHH")},
-    "2401004": {"nama": "Dewi Anggraini", "presensi": list("AHAHAHHAHAHHAHAH")},
-    "2401005": {"nama": "Eko Saputra",    "presensi": list("HHHHHHAHHHHHHHHH")},
+    "2601001": {"nama": "Bruce Banner",   "presensi": list("HHHHHHHHHHHHHHHH")},
+    "2601002": {"nama": "Franklin Klinton",   "presensi": list("HHAHHHAHHHAAHHHA")},
+    "2601003": {"nama": "Michael de Santa",  "presensi": list("HHHHIHHHHHHHSHHH")},
+    "2601004": {"nama": "Victor Von Doom", "presensi": list("AHAHAHHAHAHHAHAH")},
+    "2601005": {"nama": "Trevor Philips",    "presensi": list("HHHHHHAHHHHHHHHH")},
 }
 
 #bagian yg menghitung rekap kehadiran mahasiswa
@@ -23,6 +23,9 @@ def hitung_rekap(presensi):
     alpa = presensi.count("A")
     persen = (hadir / total * 100) if total > 0 else 0
     return hadir, izin, sakit, alpa, total, persen
+
+def garis(panjang=78):
+    print("-" * panjang)
 
 # Bagian untuk menampilkan rekap presensi mahasiswa
 def tampilkan_rekap():
