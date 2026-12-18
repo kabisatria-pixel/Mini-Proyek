@@ -1,3 +1,5 @@
+#buat sebuah program menggunakan python di thonny, Rekap presensi mahasiswa (persentase kehadiran, daftar yang di bawah 75%)
+
 #  PROGRAM REKAP PRESENSI MAHASISWA
 
 BATAS_MINIMAL = 75  # persen
