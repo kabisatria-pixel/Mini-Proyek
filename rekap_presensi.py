@@ -1,4 +1,6 @@
-#buat sebuah program menggunakan python di thonny, Rekap presensi mahasiswa (persentase kehadiran, daftar yang di bawah 75%)
+#prompt untuk AI yang kelompok kami gunakan : 
+#-analisis tahapan yang ada di dalam screenshot tersebut (screenshot penugasan di classroom)
+#-buat sebuah program menggunakan python di thonny, Rekap presensi mahasiswa (persentase kehadiran, daftar yang di bawah 75%)
 
 #  PROGRAM REKAP PRESENSI MAHASISWA
 
